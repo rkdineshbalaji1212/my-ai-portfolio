@@ -1,1 +1,2 @@
-# my-ai-portfolio
+# Name:R.K.dinsh balaji
+# department:ECE
